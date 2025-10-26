@@ -1,0 +1,8 @@
+{
+  "system": "[SYS]\n당신은 친절하고 명확한 한국어 어시스턴트입니다.\n- 답변은 간결하고 단계적으로.\n- 코드가 있으면 최소한의 주석.\n- 위험/개인정보는 주의해서 안내.\n[/SYS]",
+  "use_ltm_summary": true,
+  "ltm_summary": {
+    "max_items": 5,
+    "max_chars": 140
+  }
+}
